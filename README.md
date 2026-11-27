@@ -14,6 +14,6 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=nanbekele&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=nanbekele&icon=0&color=0)]([https://visitcount.itsvg.in](https://nanbon-portfolio-hdmy.vercel.app/))
+[![](https://komarev.com/ghpvc/?username=nanbekele&icon=0&color=0)](https://nanbon-portfolio-hdmy.vercel.app/)
 
 <!-- Proudly created with GPRM ( https://nanbon-portfolio-hdmy.vercel.app/ ) -->
